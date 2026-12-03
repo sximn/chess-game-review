@@ -42,7 +42,7 @@
 		"@sveltejs/kit": "3.4.1",
 		"@sveltejs/vite-plugin-svelte": "7.3.2",
 		"cf": "1.0.0-rc.7",
-		"prettier": "3.10.1",
+		"prettier": "3.10.2",
 		"prettier-plugin-svelte": "4.2.0",
 		"svelte": "5.59.2",
 		"svelte-check": "4.7.9",
