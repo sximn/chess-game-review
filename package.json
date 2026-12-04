@@ -40,7 +40,7 @@
 		"@playwright/test": "1.65.2",
 		"@sveltejs/adapter-static": "4.0.1",
 		"@sveltejs/kit": "3.4.1",
-		"@sveltejs/vite-plugin-svelte": "7.3.2",
+		"@sveltejs/vite-plugin-svelte": "7.3.3",
 		"cf": "1.0.0-rc.7",
 		"prettier": "3.10.2",
 		"prettier-plugin-svelte": "4.2.0",
